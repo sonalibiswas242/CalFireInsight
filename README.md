@@ -1,4 +1,4 @@
-# 🔥 CalFireInsight: Spatial Analytics for Disaster Management
+# CalFireInsight: Spatial Analytics for Disaster Management
 
 ## Overview
 
@@ -38,7 +38,7 @@ The notebook applies **GeoPandas**, **Matplotlib**, and **Folium** to explore wi
 
 ---
 
-## 🧠 Methods and Analysis
+## Methods and Analysis
 
 ### 1️. Data Loading and Preprocessing
 - Loaded shapefiles into **GeoDataFrames** using `GeoPandas`.  
